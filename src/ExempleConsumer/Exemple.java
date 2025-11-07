@@ -18,10 +18,8 @@ public class Exemple {
         listaNum.forEach(imprimirNumPar);
 
 
-        listaNum.forEach(n -> {
-            if(n % 2 != 0){
-                System.out.println(n);
-            }
-        });
+        listaNum.stream()
+                .filter(n -> n % 2 == 0)
+                .forEach(System.out::println);
     }
 }
